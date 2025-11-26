@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Salary Slip - July 2025</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    .container { width: 800px; margin: auto; border: 1px solid #aaa; padding: 20px; }
+    h2, h3 { text-align: center; margin: 5px 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    td, th { padding: 6px; font-size: 14px; }
+    .section-title { background: #f2f2f2; font-weight: bold; }
+    .right { text-align: right; }
+    .bold { font-weight: bold; }
+    .yellow-box { background: yellow; padding: 10px; width: 250px; }
+    .orange-box { background: #f4c542; padding: 10px; width: 200px; text-align: center; }
+    .flex { display: flex; justify-content: flex-end; margin-top: 20px; gap: 20px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Company Name</h2>
+    <h3>Salary Slip for July 2025</h3>
+    <hr>
+
+    <!-- Employee Info -->
+    <table>
+        <tr>
+            <td><b>Name</b></td><td>:</td><td></td>
+            <td><b>Department</b></td><td>:</td><td></td>
+        </tr>
+        <tr>
+            <td><b>Emp. No</b></td><td>:</td><td></td>
+            <td><b>Bank Name</b></td><td>:</td><td></td>
+        </tr>
+        <tr>
+            <td><b>Designation</b></td><td>:</td><td></td>
+            <td><b>A/c No.</b></td><td>:</td><td></td>
+        </tr>
+    </table>
+
+    <!-- Earnings & Deductions -->
+    <table border="1">
+        <tr class="section-title">
+            <th>Earnings</th>
+            <th>Amount (₹)</th>
+            <th>Deductions</th>
+            <th>Amount (₹)</th>
+        </tr>
+
+        <tr><td>Basic Salary</td><td>16800</td><td>EPF</td><td>1200</td></tr>
+        <tr><td>House Rent Allowances</td><td>840</td><td>Health Insurance</td><td>200</td></tr>
+        <tr><td>Conveyance Allowances</td><td>850</td><td>Professional Tax</td><td>200</td></tr>
+        <tr><td>Medical Allowances</td><td>600</td><td>TDS</td><td></td></tr>
+        <tr><td>Special Allowances</td><td>420</td><td></td><td></td></tr>
+
+        <tr class="bold">
+            <td>Gross Salary</td><td>19510</td>
+            <td>Total Deductions</td><td>1600</td>
+        </tr>
+
+        <tr class="bold">
+            <td colspan="2" style="text-align:center;">Net Pay</td>
+            <td colspan="2" style="text-align:center;">17910</td>
+        </tr>
+    </table>
+
+    <p><b>Amount in Words:</b> ____________________________________________</p>
+
+    <!-- Right Side Box -->
+    <div class="flex">
+        <div class="yellow-box">
+            <b>Per Day Income:</b> 600<br>
+            <b>Total Days in Month:</b> 30<br>
+            <b>Absent Days:</b> 2
+        </div>
+
+        <div class="orange-box">
+            <b>Paid Days: 28</b>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
